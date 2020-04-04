@@ -1,5 +1,5 @@
 ### [介绍](Introduction)
-### [实现方式](Implemention-Way)
+### [实现方式](Implementation-Way)
 ### [特性预览](Features)
 ### [配置项附录](Properties-Appendix)
 ### [参数配置参考](Param-Configuration-Reference)
