@@ -8,7 +8,7 @@
 - 也有一些基于Java标准注释生成文档的项目，但是有的无法支持`实体参数`、`泛型变量`，无法支持`多模块`、`第三方依赖`及`微服务文档集成`；有的Bug太多，UI界面不够友好；有的使用方式过于复杂（需要依赖Maven插件和繁琐的配置），甚至逻辑处理上存在问题。
 - 如果一个API文档同时集成了类PostMan的测试功能，一锤搞定，不用在`API文档`和`PostMan或RestClient之类的测试工具`间频繁切换，难道不香吗？
 
-## 特性[*详情可见*](https://github.com/liuhuagui/smalldoc/wiki/%E7%89%B9%E6%80%A7%E9%A2%84%E8%A7%88)
+## 特性[*详情可见*](https://github.com/liuhuagui/smalldoc/wiki/Features)
 - 提供了`smalldoc-spring-boot-starter`及规范配置，让你在`spring-boot`项目中快速集成文档工具
 - 基于Java源码、标准注释以及Tag生成文档，无代码入侵，保证代码清洁
 - 包含大量的注释检查断言，保证开发人员的注释习惯与注释规范
