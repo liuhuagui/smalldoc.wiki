@@ -1,5 +1,5 @@
 示例为spring-boot项目，使用 **application.yml** 做为配置文件
-##### 引入依赖
+### 引入依赖
 ```xml
 <dependency>
     <groupId>com.github.liuhuagui</groupId>
@@ -7,7 +7,7 @@
     <version>2.4</version>
 </dependency>
 ```
-##### 配置
+### 配置
 接口文档通常在开发时使用，只需要保证文档配置在开发环境下生效 —— `spring.profiles.active=dev`
 ```yml
 server: 
@@ -32,10 +32,10 @@ smalldoc:
   enabled: true #默认为true
   url-pattern: /smalldoc/* #默认为/smalldoc/*
 ```
-##### 访问地址
+### 访问地址
 - **URL:** `http://192.168.1.76:8080/my-project/smalldoc/` 
 - **METHOD:** **GET**
-##### 接口源码
+### 接口源码
 ```java
 /**
  * 文章的创建，编辑，发布，自定义
@@ -68,11 +68,11 @@ public class WriteArticleController {
     }
 }
 ```
-##### 接口文档
+### 接口文档
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20191016163729604.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzMyMzMxMDcz,size_16,color_FFFFFF,t_70)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/2019101616375367.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzMyMzMxMDcz,size_16,color_FFFFFF,t_70)
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20191016163816357.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzMyMzMxMDcz,size_16,color_FFFFFF,t_70)
-##### 文档API（用来实现自定义UI）
+### 文档API（用来实现自定义UI）
 - **URL:** `http://192.168.1.76:8080/my-project/smalldoc/` 
 - **METHOD:** POST
 ![在这里插入图片描述](https://img-blog.csdnimg.cn/20191016155016143.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzMyMzMxMDcz,size_16,color_FFFFFF,t_70)
