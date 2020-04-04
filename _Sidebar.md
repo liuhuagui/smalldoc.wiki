@@ -1,4 +1,5 @@
 ### [介绍](Introduction)
+### [快速使用](Quick-Start)
 ### [实现方式](Implementation-Way)
 ### [特性预览](Features)
 ### [配置项附录](Properties-Appendix)
