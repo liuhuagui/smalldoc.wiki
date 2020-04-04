@@ -1,5 +1,5 @@
 ## 项目
-- [https://github.com/liuhuagui/smalldoc](https://github.com/liuhuagui/smalldoc) 一个基于Java标准注释的 RESTful API 文档生成及测试工具。
+一个基于Java标准注释的 RESTful API 文档生成及测试工具。
 
 ## 为什么要造轮子？
 - 强迫症患者，接受不了 **Swagger** 的各式注解对代码的入侵造成的冗杂，更渴望清洁的代码；
