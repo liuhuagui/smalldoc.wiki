@@ -5,4 +5,4 @@
 - <kbd>javax.</kbd>包下的所有类，例如`javax.servlet.http.HttpServletRequest`、`javax.servlet.http.HttpServletResponse`
 - <kbd>org.springframework.</kbd>包下的所有类，例如`org.springframework.web.multipart.MultipartFile`、`org.springframework.web.multipart.MultipartRequest`
 
-特殊的，我们可以使用属性`smalldoc.library-type-qualified-names`或`library-type-packages`来增加额外的`库类型`，详情可见 [属性附录...](https://github.com/liuhuagui/smalldoc/wiki/Properties-Appendix)
+特殊的，我们可以使用属性`smalldoc.library-type-qualified-names`或`smalldoc.library-type-packages`来增加额外的`库类型`，详情可见 [属性附录...](https://github.com/liuhuagui/smalldoc/wiki/Properties-Appendix)
