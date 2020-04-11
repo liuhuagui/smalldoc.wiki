@@ -2,6 +2,7 @@
 ### [快速使用](Quick-Start)
 ### [实现方式](Implementation-Way)
 ### [特性预览](Features)
-### [配置项附录](Properties-Appendix)
+### [属性附录](Properties-Appendix)
 ### [参数配置参考](Param-Configuration-Reference)
+### [名词解释](https://github.com/liuhuagui/smalldoc/wiki/Dialect)
 ### [首页](Home)
