@@ -6,3 +6,9 @@
 - <kbd>org.springframework.</kbd>包下的所有类，例如`org.springframework.web.multipart.MultipartFile`、`org.springframework.web.multipart.MultipartRequest`
 
 特殊的，我们可以使用属性`smalldoc.library-type-qualified-names`或`smalldoc.library-type-packages`来增加额外的`库类型`，详情可见 [属性附录...](https://github.com/liuhuagui/smalldoc/wiki/Properties-Appendix)
+
+### 文档化类
+需要生成文档的类，通常是指定义API接口的`Controller`类。如果这部分类没有在`source-paths`给出的默认路径中包含，那么你需要把包含这些类的目录的绝对路径，使用`source-paths`指定。详情可见 [属性附录...](https://github.com/liuhuagui/smalldoc/wiki/Properties-Appendix)
+
+### 非文档化类
+有些类，并不需要生成文档，但是它们可能是声明API接口的参数，返回值，甚至是注解的类，大多数时候我们需要它们包含在源码中的注释信息用来丰富文档的内容。同样的，像 **文档化类** 一样，如果这部分类没有在`source-paths`给出的默认路径中包含，那么你需要把包含这些类的目录的绝对路径，使用`source-paths`指定。详情可见 [属性附录...](https://github.com/liuhuagui/smalldoc/wiki/Properties-Appendix)
