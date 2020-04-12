@@ -7,11 +7,14 @@
 
 特殊的，我们可以使用属性`smalldoc.library-type-qualified-names`或`smalldoc.library-type-packages`来增加额外的`库类型`，详情可见 [属性附录...](https://github.com/liuhuagui/smalldoc/wiki/Properties-Appendix)
 
+### 实体类型
+不是`库类型`就是实体类型。
+
 ### 实体字段
-不是`库类型的字段`都称为`实体字段`
+`实体类型`的字段，都称为`实体字段`
 
 ### 非实体字段
-`库类型的字段`都称为`非实体字段`
+`库类型`的字段，都称为`非实体字段`
 
 ### 继承字段
 继承于父类或祖先类的字段都称为`继承字段`
