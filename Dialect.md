@@ -7,6 +7,18 @@
 
 特殊的，我们可以使用属性`smalldoc.library-type-qualified-names`或`smalldoc.library-type-packages`来增加额外的`库类型`，详情可见 [属性附录...](https://github.com/liuhuagui/smalldoc/wiki/Properties-Appendix)
 
+### 实体字段
+不是`库类型的字段`都称为`实体字段`
+
+### 非实体字段
+`库类型的字段`都称为`非实体字段`
+
+### 继承字段
+继承于父类或祖先类的字段都称为`继承字段`
+
+### 非继承字段
+在当前类中直接声明的字段都成为`非继承字段`
+
 ### 文档化类
 需要生成文档的类，通常是指定义API接口的`Controller`类。如果这部分类没有在`source-paths`给出的默认路径中包含，那么你需要把包含这些类的目录的绝对路径，使用`source-paths`指定。详情可见 [属性附录...](https://github.com/liuhuagui/smalldoc/wiki/Properties-Appendix)
 
