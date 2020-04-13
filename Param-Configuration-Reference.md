@@ -23,7 +23,7 @@ public void test(String p, @RequestHeader(HttpHeaders.HOST) String host, HttpSer
 
 ---
 #### 2.库类型参数配置
-对于 [**库类型**](https://github.com/liuhuagui/smalldoc/wiki/Dialect#%E5%BA%93%E7%B1%BB%E5%9E%8B) 参数，除了注释，还需要决定该参数在该接口中是否必传。
+对于 [**库类型**](https://github.com/liuhuagui/smalldoc/wiki/Dialect#%E5%BA%93%E7%B1%BB%E5%9E%8B) 参数，除了注释，还需要决定该参数在该接口中`是否必传`。
 - 否 —— 正常写注释
 ```java
 /**
